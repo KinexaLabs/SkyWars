@@ -1,0 +1,6 @@
+name: 'SkyWars'
+description: 'Un plugin de SkyWars para PMMP 0.15.10'
+api: '2.0.0'
+version: '1.0.0'
+author: 'xChillz'
+main: 'dev\kinexa\skywars\core\SkyWarsPlugin'
